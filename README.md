@@ -1,45 +1,28 @@
-# Cabinet Vétérinaire Batna — Dr Merad Sofiane
+# Cabinet Vétérinaire Batna – Dr Merad Sofiane
 
-Site vitrine React + Vite, trilingue (français, arabe, anglais).
+Site vitrine statique (HTML, CSS, JavaScript) en français, arabe et anglais.
 
-## Contenu
-- Accueil, Services, À propos, Galerie, Contact
-- Six services vétérinaires
-- Galerie avec quatre photos réelles fournies pour le projet
-- Demande de rendez-vous via WhatsApp (message prérempli)
-- Bouton WhatsApp flottant toujours visible
-- Google Maps, téléphone, email, Facebook et Instagram
-- Horaires affichés : 24h/24 – 7j/7
-- Responsive mobile / tablette / ordinateur
-- SEO technique de base (title, description, robots)
+## Déploiement Vercel — sans build
+1. Téléversez **tout le contenu de ce dossier** à la racine du dépôt GitHub.
+2. Dans Vercel, ouvrez le projet connecté au dépôt.
+3. Dans Settings → Build and Development Settings :
+   - Framework Preset : **Other**
+   - Build Command : **laisser vide**
+   - Output Directory : **laisser vide** ou `.`
+   - Install Command : **laisser vide**
+4. Enregistrez, puis Deployments → Redeploy le dernier commit.
 
-## Installation
-Nécessite Node.js LTS.
+Ce projet n'utilise ni React, ni Vite, ni npm. Il ne contient donc aucun chemin d'import `/src/main.jsx` ولا خطوة build مطلوبة.
 
-```bash
-npm install
-npm run dev
-```
+## Informations intégrées
+- Téléphone / WhatsApp : +213 699 55 57 65
+- Email : Dr.merad.sofiane@outlook.com
+- Adresse : H53C+JVF, Batna, Algérie
+- Disponibilité affichée : 24h/24 – 7j/7
+- Facebook et Instagram : liens fournis pour le projet
 
-## Build de production
-```bash
-npm run build
-```
-Le dossier de sortie est `dist`.
-
-## Déploiement Vercel
-- Framework Preset: Vite
-- Root Directory: `./`
-- Build Command: `npm run build`
-- Output Directory: `dist`
-
-## Données à vérifier avant publication
-- Confirmer que le cabinet accepte bien l'affichage public des photos des animaux.
-- Vérifier le numéro WhatsApp, les horaires 24/7, l'adresse exacte et les liens sociaux.
-- Ajouter le lien Google Reviews officiel si souhaité.
-- Les textes de présentation ne constituent pas une promesse médicale ou un diagnostic.
-
-## Contact configuré
-- Téléphone / WhatsApp: +213 699 55 57 65
-- Email: Dr.merad.sofiane@outlook.com
-- Adresse: H53C+JVF, Batna, Algérie
+## À vérifier avant publication
+- Confirmer que les horaires 24h/24 – 7j/7 sont exacts.
+- Vérifier les liens sociaux, l'adresse et le numéro.
+- Ajouter des photos réelles autorisées par la clinique si souhaité.
+- Le formulaire ouvre WhatsApp avec un message prérempli ; il ne réserve pas automatiquement un rendez-vous.

@@ -1,18 +1,131 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#123b32" />
-    <meta name="description" content="Cabinet Vétérinaire Batna – Dr Merad Sofiane. Consultations, chirurgie, vaccination, imagerie médicale, analyses et reproduction animale. Disponible 24h/24 et 7j/7." />
-    <meta name="robots" content="index,follow" />
-    <title>Cabinet Vétérinaire Batna | Dr Merad Sofiane</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
-  </head>
-  <body>
-    <div id="root"></div>
- <script type="module" src="/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#123b32">
+  <meta name="description" content="Cabinet Vétérinaire Batna – Dr Merad Sofiane. Consultations, chirurgie, vaccination, imagerie médicale et soins vétérinaires. Disponible 24h/24 et 7j/7 à Batna, Algérie.">
+  <meta name="robots" content="index,follow">
+  <title>Cabinet Vétérinaire Batna | Dr Merad Sofiane</title>
+  <link rel="icon" href="assets/paw.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Cabinet Vétérinaire Batna">
+      <span class="brand-mark">✦</span>
+      <span><strong>Cabinet Vétérinaire</strong><small>BATNA · DR MERAD SOFIANE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Navigation principale">
+      <a href="#accueil" data-i18n="navHome">Accueil</a>
+      <a href="#services" data-i18n="navServices">Services</a>
+      <a href="#apropos" data-i18n="navAbout">À propos</a>
+      <a href="#galerie" data-i18n="navGallery">Galerie</a>
+      <a href="#contact" data-i18n="navContact">Contact</a>
+      <select id="language" aria-label="Language">
+        <option value="fr">FR</option><option value="ar">ع</option><option value="en">EN</option>
+      </select>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-content">
+        <span class="eyebrow" data-i18n="heroEyebrow">LES SOINS QU’ILS MÉRITENT</span>
+        <h1 data-i18n="heroTitle">La santé de vos compagnons, notre priorité.</h1>
+        <p data-i18n="heroText">Une prise en charge attentive et des soins vétérinaires adaptés, à Batna.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#contact" data-i18n="book">Prendre rendez-vous</a>
+          <a class="btn btn-outline" href="tel:+213699555765" data-i18n="call">Appeler le cabinet</a>
+        </div>
+        <div class="availability"><span class="pulse"></span><span data-i18n="availability">Disponible 24h/24 · 7j/7</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration d'un chien et d'un chat">
+        <div class="art-circle"></div>
+        <div class="pet-emoji">🐶<span>🐱</span></div>
+        <div class="art-caption"><b>Bien-être animal</b><small>Expertise · Écoute · Confiance</small></div>
+      </div>
+    </section>
+
+    <section class="trust-strip">
+      <div><strong>24/7</strong><span data-i18n="trustHours">Disponibilité</span></div>
+      <div><strong>6</strong><span data-i18n="trustServices">Services vétérinaires</span></div>
+      <div><strong>3</strong><span data-i18n="trustLanguages">Langues</span></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="servicesEyebrow">NOS COMPÉTENCES</span>
+        <h2 data-i18n="servicesTitle">Des soins complets pour leur santé</h2>
+        <p data-i18n="servicesText">Un accompagnement adapté à chaque étape de la vie de votre animal.</p>
+      </div>
+      <div class="services-grid">
+        <article class="service-card"><span class="service-icon">♡</span><h3 data-i18n="s1">Médecine générale et consultations</h3><p data-i18n="sd1">Examen clinique, diagnostic et suivi personnalisé.</p></article>
+        <article class="service-card"><span class="service-icon">✚</span><h3 data-i18n="s2">Chirurgie vétérinaire</h3><p data-i18n="sd2">Interventions et accompagnement périopératoire.</p></article>
+        <article class="service-card"><span class="service-icon">✳</span><h3 data-i18n="s3">Vaccination et prévention</h3><p data-i18n="sd3">Protocoles préventifs et conseils de santé.</p></article>
+        <article class="service-card"><span class="service-icon">⌕</span><h3 data-i18n="s4">Imagerie médicale</h3><p data-i18n="sd4">Examens d’imagerie selon les besoins de l’animal.</p></article>
+        <article class="service-card"><span class="service-icon">＋</span><h3 data-i18n="s5">Analyses et laboratoire</h3><p data-i18n="sd5">Analyses utiles à l’orientation du diagnostic.</p></article>
+        <article class="service-card"><span class="service-icon">❀</span><h3 data-i18n="s6">Reproduction animale</h3><p data-i18n="sd6">Conseils et suivi liés à la reproduction.</p></article>
+      </div>
+    </section>
+
+    <section class="about-section" id="apropos">
+      <div class="about-visual"><div class="about-symbol">✦</div><p data-i18n="aboutQuote">Chaque animal mérite une attention particulière.</p></div>
+      <div class="about-copy">
+        <span class="eyebrow" data-i18n="aboutEyebrow">À PROPOS DU CABINET</span>
+        <h2 data-i18n="aboutTitle">Une approche fondée sur le soin et la confiance.</h2>
+        <p data-i18n="aboutText">Le Cabinet Vétérinaire Batna – Dr Merad Sofiane accueille vos compagnons pour des consultations et des soins vétérinaires dans un cadre attentif et professionnel.</p>
+        <ul><li data-i18n="aboutPoint1">Écoute des propriétaires et attention au bien-être animal</li><li data-i18n="aboutPoint2">Prise en charge selon les besoins de chaque patient</li><li data-i18n="aboutPoint3">Informations claires sur les soins proposés</li></ul>
+      </div>
+    </section>
+
+    <section class="section gallery-section" id="galerie">
+      <div class="section-heading">
+        <span class="eyebrow" data-i18n="galleryEyebrow">NOS COMPAGNONS</span>
+        <h2 data-i18n="galleryTitle">Au cœur de notre attention</h2>
+        <p data-i18n="galleryText">Chiens et chats : chaque patient compte.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-tile tile-one"><span>🐕</span><b data-i18n="galleryDog">Soins canins</b></div>
+        <div class="gallery-tile tile-two"><span>🐈</span><b data-i18n="galleryCat">Soins félins</b></div>
+        <div class="gallery-tile tile-three"><span>🐾</span><b data-i18n="galleryCare">Bien-être animal</b></div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-copy">
+        <span class="eyebrow" data-i18n="contactEyebrow">NOUS CONTACTER</span>
+        <h2 data-i18n="contactTitle">Besoin d’un conseil ou d’un rendez-vous ?</h2>
+        <p data-i18n="contactText">Contactez le cabinet par téléphone ou WhatsApp. Pour les urgences, appelez directement.</p>
+        <div class="contact-details">
+          <a href="tel:+213699555765"><span>☎</span> +213 699 55 57 65</a>
+          <a href="mailto:Dr.merad.sofiane@outlook.com"><span>✉</span> Dr.merad.sofiane@outlook.com</a>
+          <a href="https://www.google.com/maps/search/?api=1&query=H53C%2BJVF%2C+Batna%2C+Algeria" target="_blank" rel="noopener"><span>⌖</span> H53C+JVF, Batna, Algérie</a>
+        </div>
+        <div class="social-links">
+          <a href="https://www.facebook.com/share/19rtMgr6rF/" target="_blank" rel="noopener">Facebook ↗</a>
+          <a href="https://www.instagram.com/cabinet_veterinaire_batna/" target="_blank" rel="noopener">Instagram ↗</a>
+        </div>
+      </div>
+      <form class="appointment-form" id="appointmentForm">
+        <h3 data-i18n="formTitle">Demande de rendez-vous</h3>
+        <label><span data-i18n="formName">Votre nom</span><input id="visitorName" name="name" required placeholder="Nom et prénom"></label>
+        <label><span data-i18n="formAnimal">Animal</span><select id="animalType" name="animal"><option value="Chien">Chien</option><option value="Chat">Chat</option><option value="Autre">Autre</option></select></label>
+        <label><span data-i18n="formReason">Motif de consultation</span><textarea id="visitReason" name="reason" rows="3" required placeholder="Décrivez brièvement votre demande"></textarea></label>
+        <button class="btn btn-gold form-submit" type="submit" data-i18n="sendWhatsApp">Envoyer via WhatsApp</button>
+        <small data-i18n="formNote">Votre demande sera ouverte dans WhatsApp pour confirmation.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#accueil"><span class="brand-mark">✦</span><span><strong>Cabinet Vétérinaire</strong><small>BATNA · DR MERAD SOFIANE</small></span></a>
+    <p>© <span id="year"></span> <span data-i18n="copyright">Cabinet Vétérinaire Batna. Tous droits réservés.</span></p>
+    <a href="#accueil" data-i18n="backTop">Retour en haut ↑</a>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/213699555765" target="_blank" rel="noopener" aria-label="Contacter le cabinet sur WhatsApp">☏</a>
+</body>
 </html>
