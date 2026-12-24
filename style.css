@@ -204,4 +204,8 @@ body {
   .gallery-tile {
     height: 280px;
   }
+}@media (max-width: 700px) {
+  .gallery-tile {
+    height: 280px !important;
+  }
 }
