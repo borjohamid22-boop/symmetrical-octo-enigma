@@ -208,4 +208,18 @@ body {
   .gallery-tile {
     height: 280px !important;
   }
+}/* FIX MOBILE MENU COLORS */
+@media (max-width: 700px) {
+  #mainNav {
+    background: #082f25 !important;
+  }
+
+  #mainNav a {
+    color: #ffffff !important;
+  }
+
+  #mainNav select {
+    color: #082f25 !important;
+    background: #ffffff !important;
+  }
 }
