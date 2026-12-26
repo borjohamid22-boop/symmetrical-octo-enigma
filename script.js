@@ -1,7 +1,7 @@
 const translations = {
   fr: {
     navHome:"Accueil",navServices:"Services",navAbout:"À propos",navGallery:"Galerie",navContact:"Contact",
-    heroEyebrow:"LES SOINS QU’ILS MÉRITENT",heroTitle:"La santé de vos compagnons, notre priorité.",heroText:"Une prise en charge attentive et des soins vétérinaires adaptés, à Batna.",book:"Prendre rendez-vous",call:"Appeler le cabinet",availability:"Disponible 24h/24 · 7j/7",
+    heroEyebrow:"VOTRE CABINET VÉTÉRINAIRE À BATNA",heroTitle:"Vétérinaire à Batna – Dr Merad Sofiane",heroText:"Le Cabinet Vétérinaire du Dr Merad Sofiane vous accueille à Batna pour les consultations, les soins et la santé de vos chiens et chats.",book:"Prendre rendez-vous",call:"Appeler le cabinet",availability:"Disponible 24h/24 · 7j/7",
     trustHours:"Disponibilité",trustServices:"Services vétérinaires",trustLanguages:"Langues",
     servicesEyebrow:"NOS COMPÉTENCES",servicesTitle:"Des soins complets pour leur santé",servicesText:"Un accompagnement adapté à chaque étape de la vie de votre animal.",
     s1:"Médecine générale et consultations",sd1:"Examen clinique, diagnostic et suivi personnalisé.",s2:"Chirurgie vétérinaire",sd2:"Interventions et accompagnement périopératoire.",s3:"Vaccination et prévention",sd3:"Protocoles préventifs et conseils de santé.",s4:"Imagerie médicale",sd4:"Examens d’imagerie selon les besoins de l’animal.",s5:"Analyses et laboratoire",sd5:"Analyses utiles à l’orientation du diagnostic.",s6:"Reproduction animale",sd6:"Conseils et suivi liés à la reproduction.",
