@@ -11,7 +11,7 @@ const translations = {
   },
   en: {
     navHome:"Home",navServices:"Services",navAbout:"About",navGallery:"Gallery",navContact:"Contact",
-    heroEyebrow:"THE CARE THEY DESERVE",heroTitle:"Your companions’ health is our priority.",heroText:"Attentive veterinary care tailored to your animal, in Batna.",book:"Book an appointment",call:"Call the clinic",availability:"Available 24/7",
+    heroEyebrow:"VETERINARY CLINIC IN BATNA",heroTitle:"Veterinary Clinic Batna – Dr Merad Sofiane",heroText:"Your veterinary clinic in Batna for consultations, vaccinations, medical care and your pets’ health follow-up.",
     trustHours:"Availability",trustServices:"Veterinary services",trustLanguages:"Languages",
     servicesEyebrow:"OUR EXPERTISE",servicesTitle:"Complete care for their health",servicesText:"Support tailored to every stage of your animal’s life.",
     s1:"General medicine and consultations",sd1:"Clinical examinations, diagnosis and follow-up.",s2:"Veterinary surgery",sd2:"Surgical procedures and perioperative care.",s3:"Vaccination and prevention",sd3:"Preventive protocols and health advice.",s4:"Medical imaging",sd4:"Imaging examinations according to your animal’s needs.",s5:"Laboratory tests",sd5:"Tests that help guide diagnosis.",s6:"Animal reproduction",sd6:"Reproduction-related advice and follow-up.",
