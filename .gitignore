@@ -1,0 +1,7 @@
+*.backup
+*.before-restore
+*.before-fix
+*.pre-language
+sitemap-BACKUP.xml
+Thumbs.db
+.DS_Store
